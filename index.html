@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Te extraño...</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #434343, #000000);
+      color: #ffffff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.5em;
+      margin-bottom: 40px;
+    }
+    #message {
+      font-size: 1.3em;
+      min-height: 80px;
+      margin-bottom: 30px;
+      color: #ffb6c1;
+    }
+    button {
+      background-color: #ff4e50;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.1em;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #ff1c26;
+    }
+    .footer {
+      margin-top: 50px;
+      font-size: 0.9em;
+      color: #aaaaaa;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hola...</h1>
+  <p>Solo quería decirte algo.</p>
+
+  <div id="message">Haz clic abajo si quieres saberlo.</div>
+
+  <button onclick="showMessage()">💬 Mostrar mensaje</button>
+
+  <div class="footer">A veces, las palabras que no se dicen... también duelen.</div>
+
+  <script>
+    const messages = [
+      "Te extraño más de lo que debería admitir.",
+      "A veces reviso nuestras conversaciones, solo para sentirme cerca otra vez.",
+      "No busco volver al pasado, solo quería que supieras que aún estás en mi corazón.",
+      "Hay momentos en que todo me recuerda a ti.",
+      "No espero nada, solo quería decirlo: te extraño.",
+      "Gracias por los momentos que compartimos. Los valoro, siempre."
+    ];
+
+    let index = 0;
+
+    function showMessage() {
+      document.getElementById('message').innerText = messages[index];
+      index = (index + 1) % messages.length;
+    }
+  </script>
+
+</body>
+</html>
